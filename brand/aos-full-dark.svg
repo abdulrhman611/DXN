@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 720" role="img" aria-label="Success Ambassadors Team — AOS"><defs>
+  <linearGradient id="aosGold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#EBD9AE"/><stop offset="0.55" stop-color="#C8A96B"/><stop offset="1" stop-color="#A9894E"/>
+  </linearGradient>
+  <radialGradient id="aosCore" cx="0.5" cy="0.4" r="0.7">
+    <stop offset="0" stop-color="#22395A"/><stop offset="1" stop-color="#0D192B"/>
+  </radialGradient>
+</defs><rect width="512" height="720" rx="40" fill="#0D192B"/><g>
+  <path d="M177.1 376.3 A168 168 0 0 1 139.3 107.2" fill="none" stroke="url(#aosGold)" stroke-width="3" stroke-linecap="round"/><ellipse cx="177.1" cy="376.3" rx="9.0" ry="21.0" transform="rotate(236.0 177.1 376.3)" fill="url(#aosGold)"/><ellipse cx="145.8" cy="354.8" rx="8.6" ry="20.1" transform="rotate(249.0 145.8 354.8)" fill="url(#aosGold)"/><ellipse cx="120.1" cy="326.7" rx="8.2" ry="19.1" transform="rotate(262.0 120.1 326.7)" fill="url(#aosGold)"/><ellipse cx="101.4" cy="293.6" rx="7.8" ry="18.2" transform="rotate(275.0 101.4 293.6)" fill="url(#aosGold)"/><ellipse cx="90.6" cy="257.2" rx="7.4" ry="17.2" transform="rotate(288.0 90.6 257.2)" fill="url(#aosGold)"/><ellipse cx="88.2" cy="219.2" rx="7.0" ry="16.3" transform="rotate(301.0 88.2 219.2)" fill="url(#aosGold)"/><ellipse cx="94.5" cy="181.7" rx="6.6" ry="15.3" transform="rotate(314.0 94.5 181.7)" fill="url(#aosGold)"/><ellipse cx="109.1" cy="146.6" rx="6.2" ry="14.4" transform="rotate(327.0 109.1 146.6)" fill="url(#aosGold)"/><ellipse cx="131.2" cy="115.6" rx="5.8" ry="13.4" transform="rotate(340.0 131.2 115.6)" fill="url(#aosGold)"/><path d="M334.9 376.3 A168 168 0 0 0 372.7 107.2" fill="none" stroke="url(#aosGold)" stroke-width="3" stroke-linecap="round"/><ellipse cx="334.9" cy="376.3" rx="9.0" ry="21.0" transform="rotate(-236.0 334.9 376.3)" fill="url(#aosGold)"/><ellipse cx="366.2" cy="354.8" rx="8.6" ry="20.1" transform="rotate(-249.0 366.2 354.8)" fill="url(#aosGold)"/><ellipse cx="391.9" cy="326.7" rx="8.2" ry="19.1" transform="rotate(-262.0 391.9 326.7)" fill="url(#aosGold)"/><ellipse cx="410.6" cy="293.6" rx="7.8" ry="18.2" transform="rotate(-275.0 410.6 293.6)" fill="url(#aosGold)"/><ellipse cx="421.4" cy="257.2" rx="7.4" ry="17.2" transform="rotate(-288.0 421.4 257.2)" fill="url(#aosGold)"/><ellipse cx="423.8" cy="219.2" rx="7.0" ry="16.3" transform="rotate(-301.0 423.8 219.2)" fill="url(#aosGold)"/><ellipse cx="417.5" cy="181.7" rx="6.6" ry="15.3" transform="rotate(-314.0 417.5 181.7)" fill="url(#aosGold)"/><ellipse cx="402.9" cy="146.6" rx="6.2" ry="14.4" transform="rotate(-327.0 402.9 146.6)" fill="url(#aosGold)"/><ellipse cx="380.8" cy="115.6" rx="5.8" ry="13.4" transform="rotate(-340.0 380.8 115.6)" fill="url(#aosGold)"/>
+  <circle cx="256" cy="228" r="118" fill="url(#aosCore)" stroke="url(#aosGold)" stroke-width="7"/>
+  <circle cx="256" cy="228" r="104" fill="none" stroke="#C8A96B" stroke-opacity="0.35" stroke-width="1.5"/>
+  <path d="M243 320 L243 188 L218 188 L256 116 L294 188 L269 188 L269 320 Z" fill="url(#aosGold)"/>
+  <polygon points="194.0,208.0 199.3,222.7 214.9,223.2 202.6,232.8 206.9,247.8 194.0,239.0 181.1,247.8 185.4,232.8 173.1,223.2 188.7,222.7" fill="url(#aosGold)"/>
+  <circle cx="314" cy="222" r="11" fill="url(#aosGold)"/>
+</g><g font-family="'IBM Plex Sans Arabic', 'Segoe UI', Tahoma, sans-serif" text-anchor="middle">
+  <rect x="96" y="430" width="320" height="56" rx="28" fill="none" stroke="url(#aosGold)" stroke-width="2.5"/>
+  <text x="256" y="469" font-size="30" font-weight="700" fill="url(#aosGold)" direction="rtl">فريق سفراء النجاح</text>
+  <text x="256" y="590" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="108" font-weight="800" letter-spacing="10" fill="url(#aosGold)">AOS</text>
+  <line x1="60" y1="548" x2="128" y2="548" stroke="url(#aosGold)" stroke-width="3"/><line x1="384" y1="548" x2="452" y2="548" stroke="url(#aosGold)" stroke-width="3"/>
+  <text x="256" y="640" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="4.5" fill="#E8D3A3">AMBASSADORS OF SUCCESS</text>
+  <circle cx="232" cy="672" r="3" fill="#C8A96B"/><circle cx="256" cy="672" r="5" fill="#C8A96B"/><circle cx="280" cy="672" r="3" fill="#C8A96B"/>
+</g></svg>
