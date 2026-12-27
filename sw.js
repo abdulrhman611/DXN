@@ -11,9 +11,9 @@
  *
  * Emergency stop: publish a sw.js that only calls self.registration.unregister().
  */
-const VERSION = "67507d270d2a";
+const VERSION = "4f082111ea5a";
 const BASE = "/DXN/";
-const PRECACHE = ["/DXN/index.html","/DXN/brand/aos-emblem-transparent.svg","/DXN/assets/index-z9XyX--5.js","/DXN/assets/index-CGJ4P8Gn.css"];
+const PRECACHE = ["/DXN/index.html","/DXN/brand/aos-emblem-transparent.svg","/DXN/assets/index-BQi1UYIo.js","/DXN/assets/index-DPYauOmy.css"];
 
 const SHELL_CACHE = `sas-shell-${VERSION}`;
 const MEDIA_CACHE = 'sas-media';
