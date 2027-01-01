@@ -1,0 +1,1 @@
+function e(e){let t=e.match(/^967(\d{3})(\d{3})(\d{3})$/);return t?`+967 ${t[1]} ${t[2]} ${t[3]}`:`+${e}`}export{e as t};
